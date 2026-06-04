@@ -4,7 +4,7 @@ import { AuthForm } from './components/AuthForm';
 import { TransferForm } from './components/TransferForm';
 
 export default function App() {
-  const { status, account, error, transferring, lastResult, connect, disconnect, transfer } = useDerivAPI();
+  const { status, account, transferring, connect, disconnect, transfer } = useDerivAPI();
 
   return (
     <>
